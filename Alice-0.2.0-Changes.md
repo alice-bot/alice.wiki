@@ -1,5 +1,3 @@
-# Changes in Alice 0.2.0
-
 ## tl;dr: Some breaking changes coming in 0.2.0
 * better help text
 * new format for writing handler functions
