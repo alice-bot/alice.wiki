@@ -8,7 +8,7 @@
 Completely changes the way that help documentation is provided for handlers.
 Now you use Elixir's built-in documentation features to provide help text.
 
-![](http://i.imgur.com/WtY3s9p.png)
+![](http://i.imgur.com/DOaGc09.png)
 
 This allows for better formatting and better help information.
 
