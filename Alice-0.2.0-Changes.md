@@ -1,12 +1,11 @@
-## tl;dr: Some breaking changes coming in 0.2.0
+## tl;dr: Some breaking changes in this version
 * better help text
 * new format for writing handler functions
 * more flexible `reply` function
 
 ## New help text
 
-Completely changes the way that help documentation is provided for handlers.
-Now you use Elixir's built-in documentation features to provide help text.
+Completely changes the way that help documentation is provided for handlers. Now you use Elixir's built-in documentation features to provide help text.
 
 ![](http://i.imgur.com/DOaGc09.png)
 
@@ -31,9 +30,7 @@ end
 
 ## More flexible `reply/2`
 
-The `reply/2` function can now take its arguments in any order
-(`reply*(conn, text`), or `reply(text, conn)`). This allows chaining on `conn`
-for sending multiple replies.
+The `reply/2` function can now take its arguments in any order (`reply(conn, text)`, or `reply(text, conn)`). This allows chaining on `conn` for sending multiple replies.
 
 ```elixir
 conn
@@ -42,8 +39,7 @@ conn
 |> reply("_Here are all the routes and commands I know about…_")
 ```
 
-Of course, you can still call `reply/2` in the original way of passing the text
-first.
+Of course, you can still call `reply/2` in the original way by passing the text first.
 
 ```elixir
 "text" |> reply(conn)
